@@ -1,12 +1,4 @@
-#include<stdio.h>
-
-// 定义线性表
-typedef struct Linear {
-	int* a;
-	int num;
-	int P;
-}Linear;
-
+#include"Linear.h"
 
 //创建线性表并返回指针
 Linear* createLinear(int num_) {
@@ -20,11 +12,50 @@ Linear* createLinear(int num_) {
 //在表后添加数据
 void appendLinear(int num_,Linear* ptr) {
 	if (ptr->P >= ptr->num) {
-		prntf("Full");
+		printf("Linear Full\n");
 		return;
 	}
 	ptr->a[ptr->P] = num_;
 	(ptr->P)++;
 }
 
-//
+//查看线性表数据
+void showLinear(Linear* ptr) {
+	for (int i = 0; i < ptr->P; i++) {
+		printf("%d ", ptr->a[i]);
+	}
+	printf("\n");
+}
+
+//表中插入数据
+void insertLinear(int num_, int pos_, Linear* ptr) {
+	if (ptr->P >= ptr->num) {
+		printf("Linear Full\n");
+		return;
+	}
+	if (pos_ <= ptr->P) {
+		for (int i = ptr->P; i > pos_; i--) {
+			ptr->a[i] = ptr->a[i - 1];
+		}
+		ptr->a[pos_] = num_;
+	}
+	else {
+		ptr->a[ptr->P] = num_;
+	}
+	(ptr->P)++;
+}
+
+//删除数据
+void deleteLinear(int pos_,Linear* ptr) {
+	for (int i =pos_; i <ptr->P; i++) {
+		ptr->a[i] = ptr->a[i + 1];
+	}
+	(ptr->P)--;
+}
+
+//释放内存
+void freeLinear(Linear* ptr) {
+	free(ptr->a);
+	free(ptr);
+	printf("P free\n");
+}
