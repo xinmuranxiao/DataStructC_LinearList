@@ -10,10 +10,10 @@ Linear* createLinear(int num_) {
 }
 
 //在表后添加数据
-void appendLinear(int num_,Linear* ptr) {
+int appendLinear(int num_,Linear* ptr) {
 	if (ptr->P >= ptr->num) {
 		printf("Linear Full\n");
-		return;
+		return 1;
 	}
 	ptr->a[ptr->P] = num_;
 	(ptr->P)++;

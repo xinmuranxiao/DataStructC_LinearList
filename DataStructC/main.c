@@ -1,5 +1,5 @@
-﻿#include"index.h"
-#include"Linear.h"
+﻿#include <stdio.h>
+#include "Linear.h"
 
 void testLinear() {
 	Linear* testP1 = createLinear(1);
