@@ -17,7 +17,9 @@ void showLinear(Linear* ptr);//查看线性表数据
 
 int insertLinear(int num_, int pos_, Linear* ptr);//插入数据
 
-int selectLinear(int num,Linear* ptr);//查找数据
+int selectLinear(int num_,Linear* ptr);//查找数据
+
+int changeLinear(int num_, int pos_, Linear* ptr);//修改数据
 
 void deleteLinear(int pos_, Linear* ptr);//删除数据
 

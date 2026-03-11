@@ -56,6 +56,17 @@ int selectLinear(int num_,Linear* ptr) {
 	return -1;
 }
 
+//修改数据
+int changeLinear(int num_, int pos_, Linear* ptr) {
+	ptr->a[pos_] = num_;
+	if (ptr->a[pos_] = num_) {
+		return 1;
+	}
+	else {
+		return -1;
+	}
+}
+
 //删除数据
 void deleteLinear(int pos_,Linear* ptr) {
 	for (int i =pos_; i <ptr->P; i++) {
