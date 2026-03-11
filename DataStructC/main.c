@@ -16,6 +16,7 @@ void testLinear() {
 	deleteLinear(0, testP2);
 	showLinear(testP2);
 	appendLinear(-2, testP2);
+	printf("%d", selectLinear(-2,testP2));
 	showLinear(testP2);
 	freeLinear(testP2);
 	testP2 = NULL;

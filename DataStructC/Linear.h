@@ -11,13 +11,13 @@ typedef struct {
 
 Linear* createLinear(int num_);//创建线性表并返回指针
 
-void appendLinear(int num_, Linear* ptr);//在表后添加数据
+int appendLinear(int num_, Linear* ptr);//在表后添加数据
 
 void showLinear(Linear* ptr);//查看线性表数据
 
-void insertLinear(int num_, int pos_, Linear* ptr);//插入数据
+int insertLinear(int num_, int pos_, Linear* ptr);//插入数据
 
-int 
+int selectLinear(int num,Linear* ptr);//查找数据
 
 void deleteLinear(int pos_, Linear* ptr);//删除数据
 

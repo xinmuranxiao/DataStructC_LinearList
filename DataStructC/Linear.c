@@ -13,10 +13,11 @@ Linear* createLinear(int num_) {
 int appendLinear(int num_,Linear* ptr) {
 	if (ptr->P >= ptr->num) {
 		printf("Linear Full\n");
-		return 1;
+		return -1;
 	}
 	ptr->a[ptr->P] = num_;
 	(ptr->P)++;
+	return 1;
 }
 
 //查看线性表数据
@@ -28,10 +29,10 @@ void showLinear(Linear* ptr) {
 }
 
 //表中插入数据
-void insertLinear(int num_, int pos_, Linear* ptr) {
+int insertLinear(int num_, int pos_, Linear* ptr) {
 	if (ptr->P >= ptr->num) {
 		printf("Linear Full\n");
-		return;
+		return -1;
 	}
 	if (pos_ <= ptr->P) {
 		for (int i = ptr->P; i > pos_; i--) {
@@ -43,6 +44,16 @@ void insertLinear(int num_, int pos_, Linear* ptr) {
 		ptr->a[ptr->P] = num_;
 	}
 	(ptr->P)++;
+}
+
+//查找数据
+int selectLinear(int num_,Linear* ptr) {
+	for (int i = 0; i < ptr->P; i++) {
+		if (ptr->a[i] == num_) {
+			return i + 1;
+		}
+	}
+	return -1;
 }
 
 //删除数据
