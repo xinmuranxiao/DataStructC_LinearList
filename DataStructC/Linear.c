@@ -51,6 +51,7 @@ void deleteLinear(int pos_,Linear* ptr) {
 		ptr->a[i] = ptr->a[i + 1];
 	}
 	(ptr->P)--;
+	printf("deleted Pos:%d in Linear\n", pos_);
 }
 
 //ÊÍ·ÅÄÚ´æ

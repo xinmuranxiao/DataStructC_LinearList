@@ -15,6 +15,8 @@ void testLinear() {
 	showLinear(testP2);
 	deleteLinear(0, testP2);
 	showLinear(testP2);
+	appendLinear(-2, testP2);
+	showLinear(testP2);
 	freeLinear(testP2);
 	testP2 = NULL;
 }
